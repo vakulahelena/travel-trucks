@@ -1,0 +1,42 @@
+.page {
+  display: flex;
+  align-items: flex-start;
+
+  gap: 63px;
+
+  max-width: 1440px;
+
+  margin: 0 auto;
+  padding: 48px 64px 52px;
+}
+
+.catalog {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  width: 888px;
+
+  gap: 40px;
+}
+
+.loadMore {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 145px;
+  height: 56px;
+
+  border: 1px solid var(--gray-light);
+  border-radius: 200px;
+
+  background: var(--white);
+
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+
+  color: var(--main);
+}

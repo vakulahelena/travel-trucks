@@ -1,0 +1,201 @@
+.container {
+  width: 360px;
+  min-height: 840px;
+  padding: 24px;
+  border-radius: 20px;
+  background-color: var(--inputs);
+  flex-shrink: 0;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+.locationSection {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 40px;
+}
+
+.label,
+.legend {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--gray);
+}
+
+.inputWrapper {
+  position: relative;
+  width: 100%;
+}
+
+.locationIcon {
+  position: absolute;
+  top: 50%;
+  left: 20px;
+
+  width: 20px;
+  height: 20px;
+
+  color: var(--gray);
+
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.locationIconActive {
+  color: var(--main);
+}
+
+.input {
+  width: 312px;
+  height: 56px;
+
+  padding: 18px 20px 18px 48px;
+
+  border: none;
+  border-radius: 12px;
+
+  outline: none;
+
+  background-color: var(--white);
+
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+
+  color: var(--main);
+}
+
+.input::placeholder {
+  color: var(--gray);
+}
+
+.input:focus {
+  outline: 2px solid var(--gray-light);
+  outline-offset: -2px;
+}
+
+.filtersTitle {
+  margin: 0 0 24px;
+
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.2;
+
+  color: var(--main);
+}
+
+.filterWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  margin-bottom: 48px;
+}
+
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  padding: 0;
+  margin: 0;
+
+  border: none;
+}
+
+.legend {
+  margin-bottom: 8px;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+
+  min-height: 24px;
+
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+
+  color: var(--main);
+
+  cursor: pointer;
+}
+
+.option input {
+  width: 24px;
+  height: 24px;
+
+  margin: 0;
+
+  cursor: pointer;
+
+  accent-color: var(--main);
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.searchButton,
+.clearButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 312px;
+  height: 56px;
+
+  border-radius: 200px;
+
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+
+  cursor: pointer;
+}
+
+.searchButton {
+  border: none;
+
+  background-color: var(--grey-green);
+  color: var(--white);
+}
+
+.searchButton:hover,
+.searchButton:focus-visible {
+  background-color: var(--green-hover);
+}
+
+.clearButton {
+  gap: 10px;
+
+  border: 1px solid var(--gray-light);
+
+  background-color: var(--white);
+  color: var(--main);
+}
+
+.clearButton:hover,
+.clearButton:focus-visible {
+  background-color: var(--olive);
+}
+
+.btnIcon {
+  width: 24px;
+  height: 24px;
+
+  color: var(--main);
+}
